@@ -299,7 +299,7 @@ El uso de `List<ServicioTuristico>` permite gestionar distintos tipos de servici
 
 ---
 
-**Repositorio GitHub:** https://github.com/Marcos17e05/POO-Sumativa2
+**Repositorio GitHub:** https://github.com/Marcos17e05/POO-Formativa5
 
 **Fecha de entrega:** [06/07/2026]
 
